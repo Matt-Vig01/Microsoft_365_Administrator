@@ -104,4 +104,4 @@ Creation using a CSV file
 <img width="295" height="64" alt="Upload CSV file" src="https://github.com/user-attachments/assets/3d7b5c91-ff51-4e1d-a470-0875f329cb79" />
 <figcaption>
    
-*Figure 25:* Once you are happy with the input data click on ***'Browse'*** to ***'Upload CSV file with your user information'***
+*Figure 25:* Once you are happy with the input data click on ***'Browse'*** to ***'Upload CSV file with your user information'*** This import the data and allow you to assign their licenses & customise their attributes in the following steps. 
