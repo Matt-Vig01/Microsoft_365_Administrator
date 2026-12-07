@@ -98,12 +98,10 @@ Creation using a CSV file
  Below, the link to the format sample provided by Microsoft (as shown in the exhibit above) 
 </p>
 
-<a href="https://1drv.ms/x/c/bcf587b7251101f9/IQDHfFPmGmt0QojnP9iZLtasAQh9x4aA7-999slnFelRWSo?e=SZNf9i" target="_blank">
-    CSV_User_Template
-</a>
+[CSV_User_sample](https://1drv.ms/x/c/bcf587b7251101f9/IQDHfFPmGmt0QojnP9iZLtasAQh9x4aA7-999slnFelRWSo?e=oObIVJ)
 
 <figure>
 <img width="295" height="64" alt="Upload CSV file" src="https://github.com/user-attachments/assets/3d7b5c91-ff51-4e1d-a470-0875f329cb79" />
 <figcaption>
    
-*Figure 25:* Once you are happy with the input data click on ***'Upload CSV file with your user information'***
+*Figure 25:* Once you are happy with the input data click on ***'Browse'*** to ***'Upload CSV file with your user information'***
