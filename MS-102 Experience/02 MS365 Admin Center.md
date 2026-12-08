@@ -109,4 +109,21 @@ Creation using a CSV file
 <h2>
 Guest users
  </h2>
- Creating guest users allows your organisation to collaborate with external users or admin accounts belonging to another organisation
+ 
+ Creating guest users allows your organisation to collaborate with external users or admin accounts belonging to another organisation, this feature enables the creation of a secure environment in which guest accounts have limited access to your organisations resources, however, just enough to complete the task at hand. These users are natively created in **Entra ID**
+
+<figure>
+<img width="308" height="383" alt="Guest_creation 2" src="https://github.com/user-attachments/assets/68b90033-ca1f-4305-8254-929b56e5538b" />
+<figcaption>
+   
+*Figure 26:* 2 templates are available, select ***invite user*** you will then be prompted to fill out information in the relevant fields, remembering to specify the appropriate ***usage location.*** At the end of the creation process, an invite will be sent via email to the recipient, allowing them to securely access the intended resources.  
+
+<h3>
+Example of guest invite
+</h3>
+
+<figure>
+<img width="672" height="460" alt="Guest_invite " src="https://github.com/user-attachments/assets/fc141861-04f8-481b-acdc-19487beb320e" />
+<figcaption>
+   
+*Figure 27:* In the figure above is an illustration of a guest invite, clicking on ***View assignment*** will redirect you to the resources pages where various will be accessible. 
