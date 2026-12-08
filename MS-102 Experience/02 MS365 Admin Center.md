@@ -105,3 +105,8 @@ Creation using a CSV file
 <figcaption>
    
 *Figure 25:* Once you are happy with the input data click on ***'Browse'*** to ***'Upload CSV file with your user information'*** This import the data and allow you to assign their licenses & customise their attributes in the following steps. 
+
+<h2>
+Guest users
+ </h2>
+ Creating guest users allows your organisation to collaborate with external users or admin accounts belonging to another organisation
