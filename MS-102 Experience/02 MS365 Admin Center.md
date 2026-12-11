@@ -132,4 +132,10 @@ Example of guest invite
  Groups in the MS365 Admin centre 
 </h1>
 
-The ***'Active groups'*** page of the admin centre provides us with an overview of the different group types that we are able to create. This allows us to better manage & organise users in a more time-efficient manner, for example, instead of having to assign a license to each and every user individually, we can add them to the appropriate security group to which the license is assigned. 
+The ***'Active groups'*** page of the admin centre provides us with an overview of the different group types that we are able to create. This allows us to better manage & organise users in a more time-efficient manner, for example, instead of having to assign a license to each and every user individually, we can add them to the appropriate security group to which the license is assigned. A more detailed look will later be presented in the **Entra ID Admin centre** 
+
+<figure>
+<img width="959" height="410" alt="Active_groups page " src="https://github.com/user-attachments/assets/a22300fb-1048-453f-8b73-c712756046a4" />
+<figcaption>
+   
+*Figure 28:* As illustrated in the exhibit, we have an overview of the created groups 
