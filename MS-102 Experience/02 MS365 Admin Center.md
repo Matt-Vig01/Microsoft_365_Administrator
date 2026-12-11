@@ -126,4 +126,10 @@ Example of guest invite
 <img width="672" height="460" alt="Guest_invite " src="https://github.com/user-attachments/assets/fc141861-04f8-481b-acdc-19487beb320e" />
 <figcaption>
    
-*Figure 27:* In the figure above is an illustration of a guest invite, clicking on ***View assignment*** will redirect you to the resources pages where various will be accessible. 
+*Figure 27:* In the figure above is an illustration of a guest invite, clicking on ***View assignment*** will redirect you to the resources pages where various apps & features will be accessible. 
+
+<h1>
+ Groups in the MS365 Admin centre 
+</h1>
+
+The ***'Active groups'*** page of the admin centre provides us with an overview of the different group types that we are able to create. This allows us to better manage & organise users in a more time-efficient manner, for example, instead of having to assign a license to each and every user individually, we can add them to the appropriate security group to which the license is assigned. 
